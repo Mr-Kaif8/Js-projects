@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Horizontal Scroll Image Gallery </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="gallery-wrap">
+       <img src="back.png" id="backBtn">
+       <div class="gallery">
+        <div>
+            <span><img src="https://images.pexels.com/photos/37523122/pexels-photo-37523122.jpeg" alt=""></span>
+            <span><img src="https://images.pexels.com/photos/5372827/pexels-photo-5372827.jpeg" alt=""></span>
+            <span><img src="https://images.pexels.com/photos/33509006/pexels-photo-33509006.jpeg" alt=""></span>
+        </div>
+        <div>
+            <span><img src="https://images.pexels.com/photos/38495227/pexels-photo-38495227.jpeg" alt=""></span>
+            <span><img src="https://images.pexels.com/photos/38519714/pexels-photo-38519714.jpeg" alt=""></span>
+            <span><img src="https://images.pexels.com/photos/33591228/pexels-photo-33591228.jpeg" alt=""></span>
+        </div>
+       <img src="next.png" id="
+       nextBtn">
+    </div>
+    
+    </div>
+
+</body>
+<script>
+    let scrollContainer = document.querySelector(".gallery");
+    let backBtn = document.getElementById("backBtn")
+    let nextBtn = document.getElementById("nextBtn")
+
+    scrollContainer.addEventListener("wheel",(evt)=>{
+        evt.preventDefault();
+        scrollContainer.scrollLeft += evt.deltaY;
+        scrollContainer.style.scrollBehaviour ="auto"
+    });
+
+    nextBtn.addEventListener("click", ()=>{
+        scrollContainer.style.scrollBehaviour ="smooth"
+        scrollContainer.scrollLeft += 900;
+
+    });
+    nextBtn.addEventListener("click", ()=>{
+        scrollContainer.style.scrollBehaviour ="smooth"
+        scrollContainer.scrollLeft -= 900;
+
+    });
+</script>
+</html>
