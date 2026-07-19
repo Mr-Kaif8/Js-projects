@@ -21,14 +21,14 @@
             <span><img src="https://images.pexels.com/photos/38519714/pexels-photo-38519714.jpeg" alt=""></span>
             <span><img src="https://images.pexels.com/photos/33591228/pexels-photo-33591228.jpeg" alt=""></span>
         </div>
-       <img src="next.png" id="
-       nextBtn">
     </div>
+    <img src="right.png" id="nextBtn">
     
     </div>
 
 </body>
 <script>
+    
     let scrollContainer = document.querySelector(".gallery");
     let backBtn = document.getElementById("backBtn")
     let nextBtn = document.getElementById("nextBtn")
@@ -36,17 +36,17 @@
     scrollContainer.addEventListener("wheel",(evt)=>{
         evt.preventDefault();
         scrollContainer.scrollLeft += evt.deltaY;
-        scrollContainer.style.scrollBehaviour ="auto"
+        scrollContainer.style.scrollBehavior ="auto"
     });
 
     nextBtn.addEventListener("click", ()=>{
-        scrollContainer.style.scrollBehaviour ="smooth"
-        scrollContainer.scrollLeft += 900;
+        scrollContainer.style.scrollBehavior ="smooth"
+        scrollContainer.scrollLeft += 320;
 
     });
-    nextBtn.addEventListener("click", ()=>{
-        scrollContainer.style.scrollBehaviour ="smooth"
-        scrollContainer.scrollLeft -= 900;
+    backBtn.addEventListener("click", ()=>{
+        scrollContainer.style.scrollBehavior ="smooth"
+        scrollContainer.scrollLeft -= 320;
 
     });
 </script>
